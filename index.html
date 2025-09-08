@@ -15,15 +15,47 @@
             
             <nav>
                 <ul class="flex md:gap-10">
-                    <li><a href="">Home</a></li>
-                    <li><a href="">New</a></li>
-                    <li><a href="">Popular</a></li>
-                    <li><a href="">Trending</a></li>
-                    <li><a href="">Categories</a></li>
+                    <li><a href="" class="hover:text-teal-500 font-medium text-lg">New</a></li>
+                    <li><a href="" class="hover:text-teal-500 font-medium text-lg">Trending</a></li>
+                    <li><a href="" class="hover:text-teal-500 font-medium text-lg">Popular</a></li>
+                    <li><a href="" class="hover:text-teal-500 font-medium text-lg">Home</a></li>
+                    <li><a href="" class="hover:text-teal-500 font-medium text-lg">Categories</a></li>
                 </ul>
             </nav>
         </div>
     </header>
     
+    <main>
+        <section>
+            <div class="max-w-[1440px] w-full mx-auto grid grid-cols-1 md:grid-cols-3 [grid-template-areas:'imgCtn_imgCtn_newsCtn''headingCtn_textCtn_newsCtn'] gap-10">
+                <div class="[grid-area:imgCtn]">
+                    <img src="image/image-web-3-desktop.jpg" alt="">
+                </div>
+                <div class="[grid-area:headingCtn]">
+                    <h1 class="text-slate-800 font-extrabold text-6xl">The Bright Future Of Web3.0?</h1>
+                </div>
+                <div class="[grid-area:textCtn]">
+                    <p class="text-xl text-gray-500 font-light">We dive into the evolution of the web that claims to put the power of the platform into the hands of the people. But is it really fulfilling it's promise?</p>
+                    <button class="py-4.5 px-8 bg-orange-600 text-slate-900 font-bold">READ MORE</button>
+                </div>
+                <section class="bg-slate-950 py-8 px-6 space-y-3 [grid-area:newsCtn]">
+                    <h2 class="text-amber-500 font-bold text-4xl">New</h2>
+                    <div class="space-y-3 py-5 border-b border-white">
+                        <h3 class="text-white font-medium text-2xl">Hydrogen Vs Electronic Cars</h3>
+                        <p class="text-gray-200 text-xl">Will Hydrogen-fueled cars ever catch up to Evs?</p>
+                    </div>
+                    <div class="space-y-3 py-5 border-b border-white">
+                        <h3 class="text-white font-medium text-2xl">The Downsides of AI Artistry</h3>
+                        <p class="text-gray-200 text-xl">What are the possible adverse effects of on-demand AI image generation?</p>
+                    </div>
+                    <div class="space-y-3 py-5">
+                        <h3 class="text-white font-medium text-2xl">Is VC Funding Drying Up?</h3>
+                        <p class="text-gray-200 text-xl">Private funding by VC Firms is down 50% YOY. We take a look at what that means</p>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+    </main>
 </body>
 </html>

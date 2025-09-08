@@ -1,4 +1,5 @@
 /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+@layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
   :root, :host {
@@ -6,9 +7,30 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-red-500: oklch(63.7% 0.237 25.331);
-    --color-red-800: oklch(44.4% 0.177 26.899);
+    --color-orange-600: oklch(64.6% 0.222 41.116);
+    --color-amber-500: oklch(76.9% 0.188 70.08);
+    --color-teal-500: oklch(70.4% 0.14 182.503);
+    --color-slate-800: oklch(27.9% 0.041 260.031);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-slate-950: oklch(12.9% 0.042 264.695);
+    --color-gray-200: oklch(92.8% 0.006 264.531);
+    --color-gray-500: oklch(55.1% 0.027 264.364);
+    --color-white: #fff;
     --spacing: 0.25rem;
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --font-weight-light: 300;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -162,21 +184,278 @@
   }
 }
 @layer utilities {
+  .mx-auto {
+    margin-inline: auto;
+  }
   .flex {
     display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .table {
+    display: table;
   }
   .w-full {
     width: 100%;
   }
+  .max-w-\[1\] {
+    max-width: 1;
+  }
+  .max-w-\[14\] {
+    max-width: 14;
+  }
+  .max-w-\[144o\] {
+    max-width: 144o;
+  }
+  .max-w-\[1440\] {
+    max-width: 1440;
+  }
   .max-w-\[1440px\] {
     max-width: 1440px;
+  }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .resize {
+    resize: both;
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .gap-10 {
+    gap: calc(var(--spacing) * 10);
+  }
+  .space-y-3 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-white {
+    border-color: var(--color-white);
+  }
+  .bg-orange-600 {
+    background-color: var(--color-orange-600);
+  }
+  .bg-slate-950 {
+    background-color: var(--color-slate-950);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
+  .py-4\.5 {
+    padding-block: calc(var(--spacing) * 4.5);
+  }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
   }
   .py-8 {
     padding-block: calc(var(--spacing) * 8);
   }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-6xl {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-light {
+    --tw-font-weight: var(--font-weight-light);
+    font-weight: var(--font-weight-light);
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .text-amber-500 {
+    color: var(--color-amber-500);
+  }
+  .text-gray-200 {
+    color: var(--color-gray-200);
+  }
+  .text-gray-500 {
+    color: var(--color-gray-500);
+  }
+  .text-slate-800 {
+    color: var(--color-slate-800);
+  }
+  .text-slate-900 {
+    color: var(--color-slate-900);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
+  .\[grid-area\:headingCtn\] {
+    grid-area: headingCtn;
+  }
+  .\[grid-area\:heading\] {
+    grid-area: heading;
+  }
+  .\[grid-area\:imgCtn\] {
+    grid-area: imgCtn;
+  }
+  .\[grid-area\:newsCtn\] {
+    grid-area: newsCtn;
+  }
+  .\[grid-area\:news\] {
+    grid-area: news;
+  }
+  .\[grid-area\:textCtn\] {
+    grid-area: textCtn;
+  }
+  .\[grid-area\:text\] {
+    grid-area: text;
+  }
+  .\[grid-template-area\:\'\'\] {
+    grid-template-area: '';
+  }
+  .\[grid-template-area\:\'img\'\] {
+    grid-template-area: 'img';
+  }
+  .\[grid-template-area\:\'imgCtn\'\] {
+    grid-template-area: 'imgCtn';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'hea\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''hea';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headind\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headind';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'heading\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''heading';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn ';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_text\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn text';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_textCtn\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn textCtn';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_textCtn_\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn textCtn ';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_textCtn_news\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn textCtn news';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_textCtn_newsCtn\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn textCtn newsCtn';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_text_ctn\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn''headingCtn text ctn';
+  }
+  .\[grid-template-area\:\'imgCtn_imgCtn_newsCtn\'\] {
+    grid-template-area: 'imgCtn imgCtn newsCtn';
+  }
+  .\[grid-template-area\:\'img_\'\] {
+    grid-template-area: 'img ';
+  }
+  .\[grid-template-area\:\'img_CtimgCtn_newsCtn\'\] {
+    grid-template-area: 'img CtimgCtn newsCtn';
+  }
+  .\[grid-template-area\:\'img_Ctn_imgCtn_newsCtn\'\] {
+    grid-template-area: 'img Ctn imgCtn newsCtn';
+  }
+  .\[grid-template-area\:\'img_img\'\] {
+    grid-template-area: 'img img';
+  }
+  .\[grid-template-area\:\'img_imgCtn\'\] {
+    grid-template-area: 'img imgCtn';
+  }
+  .\[grid-template-area\:\'img_imgCtn_\'\] {
+    grid-template-area: 'img imgCtn ';
+  }
+  .\[grid-template-area\:\'img_imgCtn_ne\'\] {
+    grid-template-area: 'img imgCtn ne';
+  }
+  .\[grid-template-area\:\'img_imgCtn_news\'\] {
+    grid-template-area: 'img imgCtn news';
+  }
+  .\[grid-template-area\:\'img_imgCtn_newsCtn\'\] {
+    grid-template-area: 'img imgCtn newsCtn';
+  }
+  .\[grid-template-areas\:\'imgCtn_imgCtn_newsCtn\'\'headingCtn_textCtn_newsCtn\'\] {
+    grid-template-areas: 'imgCtn imgCtn newsCtn''headingCtn textCtn newsCtn';
+  }
+  .hover\:text-teal-500 {
+    &:hover {
+      @media (hover: hover) {
+        color: var(--color-teal-500);
+      }
+    }
+  }
   .md\:mx-auto {
     @media (width >= 48rem) {
       margin-inline: auto;
+    }
+  }
+  .md\:grid {
+    @media (width >= 48rem) {
+      display: grid;
+    }
+  }
+  .md\:grid-cols-3 {
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .md\:grid-rows-2 {
+    @media (width >= 48rem) {
+      grid-template-rows: repeat(2, minmax(0, 1fr));
     }
   }
   .md\:justify-between {
@@ -187,6 +466,35 @@
   .md\:gap-10 {
     @media (width >= 48rem) {
       gap: calc(var(--spacing) * 10);
+    }
+  }
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-font-weight: initial;
+      --tw-outline-style: solid;
     }
   }
 }
